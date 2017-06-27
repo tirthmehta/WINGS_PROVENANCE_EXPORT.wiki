@@ -12,7 +12,7 @@
 4. Currently we have relations between the executions and expanded template (if only the expanded template is created). Further relations between the expanded template and abstract template also.
 
 ## Important Factor for Expanded Template Creation:
-The **current naming scheme** for the **expanded template** is: **ABSOLUTE_NAME_FOR_EXPANDED_TEMPLATE+"_"+HASHED_VALUE_FOR_NAMES_OF_SORTED(ALPHABETICALLY)_OF_COMPONENTS**
+The **current naming scheme** for the **expanded template** is: **ABSOLUTE_NAME_FOR_EXPANDED_TEMPLATE+"_"+HASHED_VALUE_FOR_NAMES_OF_SORTED(ALPHABETICALLY)_COMPONENTS**
 
 
 ## VALIDATIONS:
